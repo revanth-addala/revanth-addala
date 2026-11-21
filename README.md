@@ -56,7 +56,6 @@ Here are some of the projects I've worked on:
 | 🧩 Autism Spectrum Disorder Prediction | Classification model using an ensemble VotingClassifier approach. | Python, Scikit-learn, Machine Learning |
 | 📊 Machine Learning Kaggle Challenge | Large-scale classification project involving data preprocessing, model training and evaluation. | Python, Polars, LightGBM, Scikit-learn |
 
-*Project repositories and detailed documentation are being added progressively.*
 
 ---
 
