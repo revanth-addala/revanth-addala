@@ -1,80 +1,44 @@
-# Hey, I'm Revanth Addala 👋
+# Hi, I'm Revanth Addala 👋
 
-### M.Sc. Data Science Student | Python, SQL & Machine Learning | Germany 🇩🇪
+**M.Sc. Data Science student at Universität Trier, Germany | Data & AI | Python · SQL · Machine Learning · NLP**
 
-I'm pursuing my **Master's in Data Science at Universität Trier, Germany**, with an interest in transforming data into meaningful insights and building practical, data-driven solutions.
+I build end-to-end data projects: from raw data and SQL warehouses to machine learning models, NLP and deployed APIs, and I turn the results into clear findings and recommended actions.
 
-I'm passionate about exploring datasets, developing machine learning models, uncovering patterns and solving real-world problems through data.
-
-Currently, I'm strengthening my technical skills and building projects to prepare for **Werkstudent opportunities in Data Science, Data Analytics and Machine Learning in Germany.**
+🎯 Open to **Werkstudent (working student)** and **internship** positions in Data Science, Data & AI and Analytics in Germany. Available immediately.
 
 ---
 
-### 🚀 About Me
+## 📂 Featured Projects
 
-- 🎓 M.Sc. Data Science student at Universität Trier, Germany
-- 💻 Interested in Data Science, Machine Learning and Data Analytics
-- 📊 Interested in Exploratory Data Analysis, Predictive Modelling and Business Intelligence
-- 🧠 Building practical experience through academic and personal projects
-- 🌱 Currently strengthening my Python, SQL, Statistics and Machine Learning skills
-- 🇩🇪 Based in Trier, Germany
-- 🎯 Open to Werkstudent and internship opportunities in Data Science and Analytics
-
----
-
-### 🛠️ Technical Skills
-
-**Programming Languages**
- 
-- Python | R | SQL | Java
-
-**Data Science & Machine Learning**
-
-- Pandas | NumPy | Scikit-learn | TensorFlow
-- Exploratory Data Analysis (EDA)
-- Data Preprocessing & Feature Engineering
-- Classification & Regression
-- Recommendation Systems
-
-**Data Visualization & Business Intelligence**
-
-- Power BI | Matplotlib
-
-**Development Tools**
-
-- Git | GitHub | Jupyter Notebook
-
----
-
-### 📂 Featured Projects
-
-Here are some of the projects I've worked on:
-
-| Project | Description | Technologies |
+| Project | What it does | Tech |
 |---|---|---|
-| 🎬 Netflix Recommendation System | Content-based movie recommendation using text similarity techniques. | Python, TF-IDF, Cosine Similarity |
-| 🧩 Autism Spectrum Disorder Prediction | Classification model using an ensemble VotingClassifier approach. | Python, Scikit-learn, Machine Learning |
-| 📊 Machine Learning Kaggle Challenge | Large-scale classification project involving data preprocessing, model training and evaluation. | Python, Polars, LightGBM, Scikit-learn |
-
-
----
-
-### 📚 Currently Learning
-
-- Advanced Python and SQL for data analysis
-- Machine Learning and model evaluation
-- Statistics and Mathematical Foundations
-- Data Analytics and Business Intelligence
-- German Language 🇩🇪
+| 🛒 [**Marketplace Customer Experience & Revenue Intelligence**](https://github.com/revanth-addala/marketplace-cx-intelligence) | ETL pipeline and star-schema SQL warehouse on ~100,000 real e-commerce orders; found that orders 8+ days late get 79% negative reviews vs. 9% on time; negative-review risk model (2.9× better than random), NLP on ~40,000 reviews (ROC-AUC 0.98), demand forecast and REST API | Python, SQL, scikit-learn, SHAP, statsmodels, FastAPI, Docker, Power BI |
+| 🖼️ **Generative AI & Image Manipulation** (ongoing) | M.Sc. research case study on generative AI and real-vs-fake image detection with Vision Transformers | Vision Transformers, Generative AI |
+| ⚖️ **Fairness-Aware Decision-Support System** | Uncertainty-calibrated ML system on the UCI Autism Screening Adult dataset, with target-leakage removal, a fairness audit and explainability, deployed as a REST API | Python, scikit-learn, fairlearn, SHAP, MLflow, FastAPI, Docker |
+| 🎬 **Netflix Recommendation System** | Content-based movie recommender using text similarity | Python, TF-IDF, Cosine Similarity |
+| 📊 **Machine Learning Kaggle Challenge** | Large-scale classification: data preprocessing, model training and evaluation | Python, Polars, LightGBM, scikit-learn |
 
 ---
 
-### 🤝 Let's Connect
+## 🛠️ Technical Skills
 
-- 💼 **LinkedIn:** [linkedin.com/in/revanthaddala](https://www.linkedin.com/in/revanthaddala/)
-- 📧 **Email:** [revanthaddalade@gmail.com](mailto:revanthaddalade@gmail.com)
-- 💻 **GitHub:** [github.com/revanth-addala](https://github.com/revanth-addala)
+- **Programming & Data:** Python, SQL (CTEs, window functions), R, Java, pandas, NumPy, ETL / Data Pipelines, Data Warehousing
+- **Machine Learning & AI:** scikit-learn, TensorFlow, NLP, Topic Modelling, Time-Series Forecasting, Ensemble Methods
+- **Responsible AI:** fairlearn, SHAP
+- **MLOps & Engineering:** FastAPI, Docker, MLflow, pytest, Git, Jupyter
+- **Visualisation & BI:** matplotlib, Power BI (DAX)
+- **Cloud:** Microsoft Azure (3× certified), AWS
 
 ---
 
-*Learning continuously. Building practical solutions. Growing through data.* 🚀
+## 📚 Currently Learning
+
+- Generative AI and Vision Transformers (research case study)
+- PyTorch
+- German 🇩🇪 (A2, working towards B1)
+
+---
+
+## 🤝 Let's Connect
+
+💼 [linkedin.com/in/revanthaddala](https://www.linkedin.com/in/revanthaddala/) · 📧 revanthaddalade@gmail.com · 📍 Trier, Germany
